@@ -1,5 +1,6 @@
 # TrackBack
 
+TrackBack provides a centralized workflow for reporting, matching, claiming, and verifying lost-and-found items across public transport systems.
 A lost-and-found platform for public transport — riders report items they've lost or found on buses, trains and metro lines, and staff verify claims and hand items back through one dashboard instead of a lost-property notebook.
 
 Built for **Problem Statement 24: Lost and Found in Public Transport System**.
